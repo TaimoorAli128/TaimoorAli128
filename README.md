@@ -8,7 +8,7 @@
 ---
 
 ## 🏅 Certifications
-- ✅ **CKS** – Certified Kubernetes Security Specialist
+- ✅ **CKA** – Certified Kubernetes Security Specialist
 
 ---
 
@@ -114,7 +114,7 @@
 🔧  2+ Years of DevOps Engineering across Cloud & On-Prem environments
 ☁️  Multi-cloud infrastructure design & management (AWS / Azure / GCP)
 🏗️  Infrastructure as Code with Terraform & Ansible
-🐳  Kubernetes cluster management & security hardening (CKS Certified)
+🐳  Kubernetes cluster management & security hardening (CKA Certified)
 🔁  End-to-end CI/CD pipelines — GitHub Actions, GitLab CI, Jenkins, Bitbucket
 🚀  GitOps workflows with ArgoCD & sidecar container patterns
 🔐  Secrets management — HashiCorp Vault, Kubernetes Secrets, IAM, RBAC
