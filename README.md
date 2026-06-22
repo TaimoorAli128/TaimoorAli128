@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Taimoor Ali Yaqoob Baig</h1>
-<h3 align="center">🚀 DevOps Engineer | Cloud & Automation Enthusiast | CKS Certified</h3>
+<h3 align="center">🚀 DevOps Engineer | Cloud & Automation Enthusiast | CKA Certified</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=TaimoorAli128&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
